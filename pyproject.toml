@@ -31,7 +31,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "aiosqlite==0.22.1",
-    "filelock==4.2.5",
+    "filelock==4.3.0",
     "pytest>=9.0,<10.0",
     "pytest-asyncio>=1.0,<2.0",
     "ruff>=0.17,<0.18",
